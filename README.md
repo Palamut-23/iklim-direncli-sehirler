@@ -1,30 +1,23 @@
-# GEE Şehirleşme Analizi ve 2050 Simülasyonu
+# İklime Dirençli Şehirler — 2050 Simülasyonu
 
-İstanbul, İzmir, Ankara, Yozgat, Kilis ve Erzurum illerinin kentsel alan değişimini Google Earth Engine ile inceleyen çalışma ve geleceğe yönelik iklim kırılganlığı simülasyonu.
+İstanbul, İzmir, Ankara, Yozgat, Kilis ve Erzurum için gelecekteki iklim kırılganlığı senaryolarını karşılaştıran etkileşimli bir çalışma.
 
-## 🌍 Simülasyon
+## Simülasyonu aç
 
-**[2050 Gelecek Kırılganlık Simülasyonunu Aç](https://palamut-23.github.io/gee-sehirlesme-analizi/)**
+**[2050 Gelecek Kırılganlık Simülasyonu](https://palamut-23.github.io/gee-sehirlesme-analizi/)**
 
-Simülasyon, 2026–2050 arasında farklı yıllar ve altı il için önceden hesaplanmış senaryo sonuçlarını karşılaştırmaya olanak tanır. HTML tek başına çalışır; sunucu, API anahtarı veya kurulum gerektirmez. GitHub Pages etkin değilse `index.html` dosyasını indirip tarayıcıda açabilirsiniz.
+Yıl ve il seçerek senaryo sonuçlarını, göstergeleri ve haritayı inceleyebilirsiniz.
 
-Sonuçlar senaryo ve varsayımlara dayanır; kesin gelecek tahminleri değildir. Yöntem ve kaynak açıklamaları simülasyonda yer alır.
+## Teknik yapı
 
-## Google Earth Engine analizi
+- Tek dosyalı, bağımsız HTML ve CSS uygulaması.
+- Sunucu, API anahtarı, kullanıcı hesabı veya kurulum gerektirmez.
+- Hesaplanmış senaryo verileri dosyanın içinde bulunur.
+- GitHub Pages etkin değilse `index.html` dosyasını indirip tarayıcıda açın.
 
-- MODIS MCD12Q1 arazi örtüsü (500 m), sınıf 13: kentsel ve yapılaşmış alanlar
-- FAO GAUL 2015 il sınırları
-- Analiz dönemi: 2001–2023
-
-### Kullanım
-
-1. [Google Earth Engine Code Editor](https://code.earthengine.google.com/) adresini açın.
-2. [sehirlesme_analizi.js](sehirlesme_analizi.js) içeriğini yapıştırın.
-3. Run butonuna basın.
-
-Earth Engine kodu ve tarayıcı simülasyonu ayrı bileşenlerdir. Simülasyon canlı Earth Engine verisi çekmez.
+Sonuçlar varsayımlara dayalı senaryolardır; kesin gelecek tahminleri değildir. Yöntem ve kaynaklar simülasyonun içinde belirtilmiştir.
 
 ## Dosyalar
 
-- `index.html` — Etkileşimli 2050 simülasyonu (GitHub Pages ana sayfası).
-- `sehirlesme_analizi.js` — Earth Engine yıllık kentsel alan analizi.
+- `index.html` — 2050 simülasyonu.
+- `.nojekyll` — statik GitHub Pages yayını için yapılandırma.
