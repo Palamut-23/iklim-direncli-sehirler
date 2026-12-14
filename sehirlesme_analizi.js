@@ -48,9 +48,9 @@ var yillikTablo = yillar.map(function(yil) {
   });
 
   return ilBazliKayitlar;
-}).flatten();
+});
 
-var sonucFC = ee.FeatureCollection(yillikTablo);
+var sonucFC = ee.FeatureCollection(yillikTablo).flatten();
 
 // 3. Konsola tablo olarak yazdır
 print('Yıllık Kentsel Alan Tablosu (km²):', sonucFC);
