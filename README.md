@@ -1,23 +1,28 @@
-# İklime Dirençli Şehirler — 2050 Simülasyonu
+# Genç Klimatologlar — İklime Dirençli Şehirler
 
-İstanbul, İzmir, Ankara, Yozgat, Kilis ve Erzurum için gelecekteki iklim kırılganlığı senaryolarını karşılaştıran etkileşimli bir çalışma.
+İstanbul, Ankara, İzmir, Erzurum, Yozgat ve Kilis için iklim, nüfus ve şehirleşme senaryolarını inceleyen eğitim amaçlı çalışma.
 
-## Simülasyonu aç
+## Simülasyonlar
 
-**[2050 Gelecek Kırılganlık Simülasyonu](https://palamut-23.github.io/gee-sehirlesme-analizi/)**
+| Simülasyon | Açıklama | GitHub Pages* |
+| --- | --- | --- |
+| [İklim Atlası](iklim-atlasi.html) | 2025–2050 sıcaklık, yağış ve nüfus senaryoları; temsili şehirleşme, harita, grafikler ve CSV dışa aktarma. | [Simülasyonu aç](https://palamut-23.github.io/iklim-direncli-sehirler/iklim-atlasi.html) |
+| [2050 Gelecek Kırılganlık Simülasyonu](index.html) | Mevcut kırılganlık skoru ve il bazlı göstergeler. | [Simülasyonu aç](https://palamut-23.github.io/iklim-direncli-sehirler/) |
 
-Yıl ve il seçerek senaryo sonuçlarını, göstergeleri ve haritayı inceleyebilirsiniz.
+\* GitHub Pages bu reponun `main` dalının kök dizininden etkinleştirilmişse bağlantılar çalışır. Alternatif olarak HTML dosyasını indirip yerel tarayıcınızda açabilirsiniz.
 
-## Teknik yapı
+## Veri ve yöntem
 
-- Tek dosyalı, bağımsız HTML ve CSS uygulaması.
-- Sunucu, API anahtarı, kullanıcı hesabı veya kurulum gerektirmez.
-- Hesaplanmış senaryo verileri dosyanın içinde bulunur.
-- GitHub Pages etkin değilse `index.html` dosyasını indirip tarayıcıda açın.
+İklim Atlası, proje Excel dosyasındaki ortalama sıcaklık ve yağış değerlerini önceki simülasyondaki 2025 nüfus yoğunluğu ve 2050 nüfus eğilimiyle birleştirir. Kullanıcı varsayımları değiştirerek yıllara göre senaryoyu inceleyebilir.
 
-Sonuçlar varsayımlara dayalı senaryolardır; kesin gelecek tahminleri değildir. Yöntem ve kaynaklar simülasyonun içinde belirtilmiştir.
+- Yapı alanı endeksi temsili bir hesaplamadır; gerçek yapılaşmış arazi yüzdesi veya uydu gözlemi değildir.
+- Sonuçlar eğitim amaçlı senaryolardır, kesin gelecek tahminleri değildir.
+- Veri kaynakları, varsayımlar ve hesaplama yöntemi simülasyonların içindeki yöntem bölümünde açıklanmıştır.
 
-## Dosyalar
+## Teknik yapı ve dosyalar
 
-- `index.html` — 2050 simülasyonu.
-- `.nojekyll` — statik GitHub Pages yayını için yapılandırma.
+- `iklim-atlasi.html` — İklim Atlası, bütün CSS, JavaScript ve başlangıç verilerini içeren tek dosyalı uygulama.
+- `index.html` — Orijinal 2050 kırılganlık simülasyonu; korunmuştur.
+- `.nojekyll` — Statik GitHub Pages yapılandırması.
+
+Her iki simülasyon da sunucu, API anahtarı, Google Earth Engine veya harici kütüphane gerektirmeden tarayıcıda çalışır.
