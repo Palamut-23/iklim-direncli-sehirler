@@ -40,6 +40,10 @@ Türkiye sınırı: Natural Earth. Ayrıntılar her simülasyonun "yöntem" böl
 
 Çalışmada yapay zekâ araçlarından yararlanılmıştır (bu README'nin düzenlenmesinde Claude).
 
+## Lisans
+
+Kod ve belgeler [MIT lisansı](LICENSE) ile açık kaynaktır. TÜİK, Natural Earth ve diğer üçüncü taraf verileri kendi kullanım koşullarına tabidir.
+
 ## Dosyalar
 
 - `iklim-atlasi.html` — İklim Atlası
